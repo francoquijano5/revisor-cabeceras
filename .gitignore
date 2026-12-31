@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# Certificados y claves de prueba: nunca se suben al repositorio
+*.pem
+*.key
+# Respuestas guardadas e informes: pueden llevar cookies y datos de tu web
+cabeceras*.txt
+informe*.json
+informe*.txt
